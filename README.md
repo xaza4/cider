@@ -14,16 +14,13 @@
 
 </div>
 
-Cider targets Roblox Android x86_64/Sober
+Cider targets Roblox Android x86_64/Sober and aims to provide seamless Luau execution.
 
 ## Features
 
 - Luau compilation and execution
-- In-game editor and console
-- Saved scripts and autoexecute
-- Workspace and file APIs
-- HTTP and WebSocket helpers
-- Input, drawing, signal & actor libraries
+- In-game editor + console redirection
+- Sober Anticheat bypass
 
 The core editor has four pages: Code, Console, Saved Scripts, and Settings.
 
@@ -31,3 +28,4 @@ The core editor has four pages: Code, Console, Saved Scripts, and Settings.
 This command requires `curl` to be installed.
 ```sh
 # tbd
+```
