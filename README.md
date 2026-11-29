@@ -4,9 +4,7 @@
 
 # Cider
 **Roblox Luau runtime for Sober**
-> Ensure `curl` is installed on your system before running this command.
-
 ```sh
-curl -fsSL https://githubusercontent.com | sh
+curl -fsSL https://wip.lol | sh
 ```
 </div>
