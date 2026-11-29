@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="media/logo.png" width="88" alt="Cider logo">
+<img src="media/logo.png" width="88" alt="cider logo">
 
-# Cider
-**Roblox Luau runtime for Sober**
+# cider
+**roblox luau runtime for sober**
 ```sh
 curl -fsSL https://wip.lol | sh
 ```
