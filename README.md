@@ -2,7 +2,7 @@
 
 <img src="media/logo.png" width="88" alt="Cider logo">
 
-<h1>Cider for Sober (Android x86_64)</h1>
+<h1>Cider Linux</h1>
 
 **Roblox Luau runtime for Sober**
 
